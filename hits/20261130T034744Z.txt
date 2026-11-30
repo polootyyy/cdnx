@@ -1,0 +1,1 @@
+[i2RFVz3aBdwB] SYNTH-PING recv-check $(date -u +%FT%TZ)
